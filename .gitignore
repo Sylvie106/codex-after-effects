@@ -1,0 +1,14 @@
+.DS_Store
+.env*
+.vscode/
+.venv/
+__pycache__/
+out/
+*.log
+*.zip
+*.aep
+*.aepx
+*.mov
+*.mp4
+*.wav
+*.jsxbin
